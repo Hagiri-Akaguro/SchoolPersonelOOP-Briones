@@ -1,0 +1,7 @@
+/home/lenovo/Desktop/PROJECTS/SchoolPersonelOOP/obj/Debug/net8.0/SchoolPersonelOOP.GeneratedMSBuildEditorConfig.editorconfig
+/home/lenovo/Desktop/PROJECTS/SchoolPersonelOOP/obj/Debug/net8.0/SchoolPersonelOOP.AssemblyInfoInputs.cache
+/home/lenovo/Desktop/PROJECTS/SchoolPersonelOOP/obj/Debug/net8.0/SchoolPersonelOOP.AssemblyInfo.cs
+/home/lenovo/Desktop/PROJECTS/SchoolPersonelOOP/obj/Debug/net8.0/SchoolPersonelOOP.csproj.CoreCompileInputs.cache
+/home/lenovo/Desktop/PROJECTS/SchoolPersonelOOP/obj/Debug/net8.0/SchoolPersonelOOP.dll
+/home/lenovo/Desktop/PROJECTS/SchoolPersonelOOP/obj/Debug/net8.0/refint/SchoolPersonelOOP.dll
+/home/lenovo/Desktop/PROJECTS/SchoolPersonelOOP/obj/Debug/net8.0/SchoolPersonelOOP.pdb
